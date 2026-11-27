@@ -1,0 +1,15 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+_stt_worker.py
+memory.json
+token.json
+credentials*.json
+.spotify_cache
+voices/
+mikasa.png
+*.log
+.env
+run_log.txt
+"@ | Out-File -FilePath .gitignore -Encoding utf8

@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-ollama
+faster-whisper
+sounddevice
+numpy
+PyQt5
+python-vlc
+yt-dlp
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+piper-tts
