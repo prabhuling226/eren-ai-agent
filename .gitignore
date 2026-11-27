@@ -12,4 +12,4 @@ mikasa.png
 *.log
 .env
 run_log.txt
-"@ | Out-File -FilePath .gitignore -Encoding utf8
+"@ | Out-File -FilePath .gitignore -Encoding utf8credentials*.json
